@@ -6,7 +6,7 @@ import path from 'path'
 export default defineConfig({
   server: {
     host: '0.0.0.0',
-    allowedHosts: ['localhost', '127.0.0.1','dev.58.com'],
+    allowedHosts: ['localhost', '127.0.0.1','dev.my.com'],
     proxy: {
       '/api': {
         target: 'https://xxx.com',
